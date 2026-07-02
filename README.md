@@ -7,12 +7,10 @@ Imagej Plugin for supporting manual mask annotation using ROI Manager in ImageJ/
 
 ## Installation:
 
-Download .jar file from [Download_Link](https://github.com/AnhMinhDo/Quick_Save_Mask/releases/download/v0.1.0-alpha/Quick_Save_Mask.jar)
+Download file from [Download_Link](https://github.com/AnhMinhDo/Quick_Save_Mask/releases/download/v0.1.0-alpha/Quick_Save_Mask.jar)
 
 Place .jar file in Fiji.app>Plugins folder
-
 Start Fiji
-
 Quick Save Mask can be found in Plugins Menu of ImageJ/Fiji
 
 ## Usage:
